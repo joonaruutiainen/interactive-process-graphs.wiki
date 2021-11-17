@@ -4,6 +4,6 @@ Welcome to the interactive-process-graphs wiki!
 
 Here is the initial UI design for the process graph.
 
-![Default UI](https://imgur.com/FfXdjwU)
+![Default UI](https://i.imgur.com/FfXdjwU.png)
 
-![Tooltip for Node component](https://imgur.com/bAVhJHL)
+![Tooltip for Node component](https://i.imgur.com/bAVhJHL.png)
